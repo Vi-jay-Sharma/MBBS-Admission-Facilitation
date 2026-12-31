@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Management | MBBS Admission Facilitation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-logo">M</div>
+            <div>
+                <h3>MBBS Admission</h3>
+                <p>Facilitation</p>
+                <small>Maharashtra • Admin Portal</small>
+            </div>
+        </div>
+
+        <p class="menu-heading">WORKSPACE</p>
+
+        <nav class="sidebar-menu">
+            <a href="index.html">▦ Dashboard Overview</a>
+            <a href="students.html">♟ Students</a>
+            <a href="enquiries.html">✉ Enquiries</a>
+            <a href="counselling.html">◷ Counselling</a>
+            <a href="documents.html" class="active">▤ Documents</a>
+            <a href="colleges.html">♧ College Directory</a>
+            <a href="admission-updates.html">◎ Admission Updates</a>
+            <a href="india-abroad.html">✈ India & Abroad</a>
+            <a href="academic-profile.html">▣ 12th / PCB Details</a>
+            <a href="webinars.html">▣ Webinars & Workshops</a>
+            <a href="reports.html">▤ Spreadsheet / Reports</a>
+            <a href="college-preferences.html">★ College Preferences</a>
+            <a href="merit-list.html">☰ Merit List Management</a>
+            <a href="seat-allotment.html">◉ Seat Allotment Rounds</a>
+            <a href="admission-tracking.html">✓ Admission Tracking</a>
+            <a href="services.html">₹ Free & Paid Services</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            Demo Interface • Sample data only<br>
+            MBBS Admission Facilitation – Maharashtra
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <small>Workspace / Document Management</small>
+                <h2>Document Management</h2>
+            </div>
+
+            <div class="admin-profile">
+                <div class="admin-avatar">AD</div>
+                <div>
+                    <strong>Administrator</strong>
+                    <small>Demo account</small>
+                </div>
+            </div>
+        </header>
+
+        <div class="demo-notice">
+            ⚠ DEMO PREVIEW — All names and document records shown here are fictional sample data.
+        </div>
+
+        <!-- DOCUMENT MANAGEMENT CARD -->
+        <section class="panel">
+
+            <div class="document-header">
+
+                <div>
+                    <h3>Document Management</h3>
+                    <p>Review submitted student documents</p>
+                </div>
+
+                <select id="documentFilter">
+                    <option value="all">All documents</option>
+                    <option value="approved">Approved</option>
+                    <option value="pending">Pending review</option>
+                    <option value="correction">Correction requested</option>
+                </select>
+
+            </div>
+
+            <div class="table-container">
+
+                <table id="documentTable">
+
+                    <thead>
+                        <tr>
+                            <th>STUDENT</th>
+                            <th>DOCUMENT</th>
+                            <th>SUBMITTED</th>
+                            <th>REVIEW STATUS</th>
+                            <th>ACTION</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td><strong>Aarav Patil</strong></td>
+                            <td>NEET Scorecard</td>
+                            <td>Demo date</td>
+                            <td>
+                                <span class="document-status approved">
+                                    Approved
+                                </span>
+                            </td>
+                            <td>
+                                <button class="document-action">View</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>Saanvi Deshmukh</strong></td>
+                            <td>Domicile Certificate</td>
+                            <td>Demo date</td>
+                            <td>
+                                <span class="document-status pending">
+                                    Pending review
+                                </span>
+                            </td>
+                            <td>
+                                <button class="document-action">Review</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>Vivaan Sharma</strong></td>
+                            <td>12th Marksheet</td>
+                            <td>Demo date</td>
+                            <td>
+                                <span class="document-status correction">
+                                    Correction requested
+                                </span>
+                            </td>
+                            <td>
+                                <button class="document-action">Review</button>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <footer>
+            MBBS Admission Facilitation – Maharashtra | Document Management
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

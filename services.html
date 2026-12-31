@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free & Paid Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-logo">M</div>
+            <div>
+                <h3>MBBS Admission</h3>
+                <p>Facilitation</p>
+                <small>Maharashtra • Admin Portal</small>
+            </div>
+        </div>
+
+        <p class="menu-heading">WORKSPACE</p>
+
+        <nav class="sidebar-menu">
+            <a href="index.html">▦ Dashboard Overview</a>
+            <a href="students.html">♟ Students</a>
+            <a href="enquiries.html">✉ Enquiries</a>
+            <a href="counselling.html">◷ Counselling</a>
+            <a href="documents.html">▤ Documents</a>
+            <a href="colleges.html">♧ College Directory</a>
+            <a href="admission-updates.html">◎ Admission Updates</a>
+            <a href="india-abroad.html">✈ India & Abroad</a>
+            <a href="academic-profile.html">▣ 12th / PCB Details</a>
+            <a href="webinars.html">▣ Webinars & Workshops</a>
+            <a href="reports.html">▤ Spreadsheet / Reports</a>
+            <a href="college-preferences.html">★ College Preferences</a>
+            <a href="merit-list.html">☰ Merit List Management</a>
+            <a href="seat-allotment.html">◉ Seat Allotment Rounds</a>
+            <a href="admission-tracking.html">✓ Admission Tracking</a>
+            <a href="services.html" class="active">₹ Free & Paid Services</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            Demo Interface • Sample data only<br>
+            MBBS Admission Facilitation – Maharashtra
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <small>Workspace / Free & Paid Services</small>
+                <h2>Free & Paid Services</h2>
+            </div>
+
+            <div class="admin-profile">
+                <div class="admin-avatar">AD</div>
+                <div>
+                    <strong>Administrator</strong>
+                    <small>Demo account</small>
+                </div>
+            </div>
+        </header>
+
+        <div class="demo-notice">
+            ⚠ DEMO PREVIEW — All names, numbers, records and statistics shown here are fictional sample data.
+            This dashboard is a visual prototype, not connected to a live database.
+        </div>
+
+        <!-- SERVICE CARDS -->
+
+        <section class="services-grid">
+
+            <div class="panel service-card">
+
+                <span class="service-badge free">Free</span>
+
+                <h3>Free Counselling & Initial Guidance</h3>
+
+                <p>No-fee introductory session and awareness support.</p>
+
+                <h2>26</h2>
+                <small>Illustrative requests</small>
+
+                <div class="service-item">
+                    <strong>Free Initial Counselling</strong>
+                    <p>Capture student query, preferred date/time and contact details.</p>
+                </div>
+
+                <div class="service-item">
+                    <strong>Free Webinars / Workshops</strong>
+                    <p>Manage registrations and attendance for awareness sessions.</p>
+                </div>
+
+            </div>
+
+            <div class="panel service-card">
+
+                <span class="service-badge paid">Paid</span>
+
+                <h3>Paid Personal Counselling</h3>
+
+                <p>Paid consultation workflow – fees and payment provider to be configured by the organisation.</p>
+
+                <h2>18</h2>
+                <small>Illustrative requests</small>
+
+                <div class="service-item">
+                    <strong>Personal Counselling</strong>
+                    <p>Track requested service, appointment, assigned counsellor and payment status.</p>
+                </div>
+
+                <div class="service-item">
+                    <strong>Payment & Receipt Tracking</strong>
+                    <p>Connect a payment gateway only after client confirms pricing, refund terms and provider.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- COUNSELLING REQUEST TABLE -->
+
+        <section class="panel requests-panel">
+
+            <div class="section-header">
+                <div>
+                    <h3>Counselling Service Requests</h3>
+                    <p>Sample records for demonstration only.</p>
+                </div>
+
+                <button class="primary-btn" onclick="alert('Add Request form will be connected with Django backend.')">
+                    + Add Request
+                </button>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>STUDENT</th>
+                            <th>SERVICE</th>
+                            <th>TYPE</th>
+                            <th>PAYMENT</th>
+                            <th>APPOINTMENT STATUS</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td><strong>Aarav Patil</strong></td>
+                            <td>Initial Guidance</td>
+                            <td>Free</td>
+                            <td>Not applicable</td>
+                            <td><span class="status approved">Confirmed</span></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>Meera Shah</strong></td>
+                            <td>Personal Admission Consultation</td>
+                            <td>Paid</td>
+                            <td><span class="status pending">Awaiting payment</span></td>
+                            <td><span class="status review">Requested</span></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <footer>
+            MBBS Admission Facilitation – Maharashtra - Dashboard UI Demo
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

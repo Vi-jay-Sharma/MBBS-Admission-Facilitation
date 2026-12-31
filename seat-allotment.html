@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seat Allotment Rounds</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-logo">M</div>
+            <div>
+                <h3>MBBS Admission</h3>
+                <p>Facilitation</p>
+                <small>Maharashtra • Admin Portal</small>
+            </div>
+        </div>
+
+        <p class="menu-heading">WORKSPACE</p>
+
+        <nav class="sidebar-menu">
+            <a href="index.html">▦ Dashboard Overview</a>
+            <a href="students.html">♟ Students</a>
+            <a href="enquiries.html">✉ Enquiries</a>
+            <a href="counselling.html">◷ Counselling</a>
+            <a href="documents.html">▤ Documents</a>
+            <a href="colleges.html">♧ College Directory</a>
+            <a href="admission-updates.html">◎ Admission Updates</a>
+            <a href="india-abroad.html">✈ India & Abroad</a>
+            <a href="academic-profile.html">▣ 12th / PCB Details</a>
+            <a href="webinars.html">▣ Webinars & Workshops</a>
+            <a href="reports.html">▤ Spreadsheet / Reports</a>
+            <a href="college-preferences.html">★ College Preferences</a>
+            <a href="merit-list.html">☰ Merit List Management</a>
+            <a href="seat-allotment.html" class="active">◉ Seat Allotment Rounds</a>
+            <a href="admission-tracking.html">✓ Admission Tracking</a>
+            <a href="services.html">₹ Free & Paid Services</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            Demo Interface • Sample data only<br>
+            MBBS Admission Facilitation – Maharashtra
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <small>Workspace / Seat Allotment Rounds</small>
+                <h2>Seat Allotment Rounds</h2>
+            </div>
+
+            <div class="admin-profile">
+                <div class="admin-avatar">AD</div>
+                <div>
+                    <strong>Administrator</strong>
+                    <small>Demo account</small>
+                </div>
+            </div>
+        </header>
+
+        <div class="demo-notice">
+            ⚠ DEMO PREVIEW — All names, numbers, records and statistics shown here are fictional sample data.
+            This dashboard is a visual prototype, not connected to a live database.
+        </div>
+
+        <section class="panel">
+
+            <div class="reports-header">
+                <div>
+                    <h3>Seat Allotment Round Management</h3>
+                    <p>Track the counselling rounds shown in the client brochure.</p>
+                </div>
+
+                <button class="export-btn"
+                    onclick="alert('Round update form will be connected with Django backend.')">
+                    + Update Round
+                </button>
+            </div>
+
+            <!-- ROUND CARDS -->
+
+            <div class="round-grid">
+
+                <div class="round-card">
+                    <h3>Round 1</h3>
+                    <p>Initial seat allotment · Report if satisfied.</p>
+                    <span class="round-badge">Round stage</span>
+                </div>
+
+                <div class="round-card">
+                    <h3>Round 2</h3>
+                    <p>Further allotment · Upgrade option as applicable.</p>
+                    <span class="round-badge">Round stage</span>
+                </div>
+
+                <div class="round-card">
+                    <h3>Mop-Up Round</h3>
+                    <p>Vacant seat round, subject to current official rules.</p>
+                    <span class="round-badge vacant">Vacant seats</span>
+                </div>
+
+                <div class="round-card">
+                    <h3>Stray Vacancy Round</h3>
+                    <p>Final vacancy round, subject to current official rules.</p>
+                    <span class="round-badge final">Final round</span>
+                </div>
+
+            </div>
+
+            <!-- STUDENT ALLOTMENT TABLE -->
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>STUDENT</th>
+                            <th>ROUND</th>
+                            <th>ALLOTMENT STATUS</th>
+                            <th>REPORTING</th>
+                            <th>NEXT ACTION</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td><strong>Aarav Patil</strong></td>
+                            <td>Round 1</td>
+                            <td>
+                                <span class="status-badge submitted">
+                                    Sample allotted
+                                </span>
+                            </td>
+                            <td>Awaiting confirmation</td>
+                            <td>Review allotment letter</td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>Saanvi Deshmukh</strong></td>
+                            <td>Round 2</td>
+                            <td>
+                                <span class="status-badge pending">
+                                    Pending
+                                </span>
+                            </td>
+                            <td>Not started</td>
+                            <td>Track result</td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>Vivaan Sharma</strong></td>
+                            <td>Mop-Up</td>
+                            <td>
+                                <span class="status-badge review">
+                                    Not processed
+                                </span>
+                            </td>
+                            <td>Not started</td>
+                            <td>Check eligibility</td>
+                        </tr>
+
+                    </tbody>
+                </table>
+
+            </div>
+
+            <p class="reports-note">
+                Round names and sequence are reproduced from the supplied brochure.
+                Actual round availability, eligibility and dates must be confirmed from current official notices.
+            </p>
+
+        </section>
+
+        <footer>
+            MBBS Admission Facilitation – Maharashtra - Dashboard UI Demo
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

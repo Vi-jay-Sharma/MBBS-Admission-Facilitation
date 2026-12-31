@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merit List Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-logo">M</div>
+            <div>
+                <h3>MBBS Admission</h3>
+                <p>Facilitation</p>
+                <small>Maharashtra • Admin Portal</small>
+            </div>
+        </div>
+
+        <p class="menu-heading">WORKSPACE</p>
+
+        <nav class="sidebar-menu">
+            <a href="index.html">▦ Dashboard Overview</a>
+            <a href="students.html">♟ Students</a>
+            <a href="enquiries.html">✉ Enquiries</a>
+            <a href="counselling.html">◷ Counselling</a>
+            <a href="documents.html">▤ Documents</a>
+            <a href="colleges.html">♧ College Directory</a>
+            <a href="admission-updates.html">◎ Admission Updates</a>
+            <a href="india-abroad.html">✈ India & Abroad</a>
+            <a href="academic-profile.html">▣ 12th / PCB Details</a>
+            <a href="webinars.html">▣ Webinars & Workshops</a>
+            <a href="reports.html">▤ Spreadsheet / Reports</a>
+            <a href="college-preferences.html">★ College Preferences</a>
+            <a href="merit-list.html" class="active">☰ Merit List Management</a>
+            <a href="seat-allotment.html">◉ Seat Allotment Rounds</a>
+            <a href="admission-tracking.html">✓ Admission Tracking</a>
+            <a href="services.html">₹ Free & Paid Services</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            Demo Interface • Sample data only<br>
+            MBBS Admission Facilitation – Maharashtra
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <small>Workspace / Merit List Management</small>
+                <h2>Merit List Management</h2>
+            </div>
+
+            <div class="admin-profile">
+                <div class="admin-avatar">AD</div>
+                <div>
+                    <strong>Administrator</strong>
+                    <small>Demo account</small>
+                </div>
+            </div>
+        </header>
+
+        <div class="demo-notice">
+            ⚠ DEMO PREVIEW — All names, numbers, records and statistics shown here are fictional sample data.
+            This dashboard is a visual prototype, not connected to a live database.
+        </div>
+
+        <section class="panel">
+
+            <div class="reports-header">
+                <div>
+                    <h3>Maharashtra Merit List Management</h3>
+                    <p>Brochure workflow: Document Verification → Provisional Merit List → Corrections / Grievances → Final Merit List.</p>
+                </div>
+
+                <button class="export-btn"
+                    onclick="alert('Merit list update form will be connected with Django backend.')">
+                    + Add Merit Update
+                </button>
+            </div>
+
+            <div class="merit-grid">
+
+                <!-- MERIT LIST WORKFLOW -->
+
+                <div class="merit-box">
+
+                    <h3>Merit List Workflow</h3>
+
+                    <div class="merit-step">
+                        <div class="merit-label">
+                            <span>1. Document Verification</span>
+                            <strong>In progress</strong>
+                        </div>
+                        <div class="merit-bar">
+                            <div style="width:75%"></div>
+                        </div>
+                    </div>
+
+                    <div class="merit-step">
+                        <div class="merit-label">
+                            <span>2. Provisional Merit List</span>
+                            <strong>Pending</strong>
+                        </div>
+                        <div class="merit-bar">
+                            <div style="width:36%"></div>
+                        </div>
+                    </div>
+
+                    <div class="merit-step">
+                        <div class="merit-label">
+                            <span>3. Corrections / Grievances</span>
+                            <strong>Upcoming</strong>
+                        </div>
+                        <div class="merit-bar">
+                            <div style="width:10%"></div>
+                        </div>
+                    </div>
+
+                    <div class="merit-step">
+                        <div class="merit-label">
+                            <span>4. Final Merit List</span>
+                            <strong>Pending</strong>
+                        </div>
+                        <div class="merit-bar">
+                            <div style="width:0%"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- MERIT LIST NOTICES -->
+
+                <div class="merit-box">
+
+                    <h3>Merit List Notices</h3>
+
+                    <div class="merit-notice-item">
+                        <strong>Provisional Merit List</strong>
+                        <p>Upload official PDF/link after publication by the competent authority.</p>
+                    </div>
+
+                    <div class="merit-notice-item">
+                        <strong>Grievance / Correction Window</strong>
+                        <p>Track student correction requests and resolution status.</p>
+                    </div>
+
+                    <div class="merit-notice-item">
+                        <strong>Final Merit List</strong>
+                        <p>Publish verified final list reference and date.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            MBBS Admission Facilitation – Maharashtra - Dashboard UI Demo
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

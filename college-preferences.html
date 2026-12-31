@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Preference Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-logo">M</div>
+            <div>
+                <h3>MBBS Admission</h3>
+                <p>Facilitation</p>
+                <small>Maharashtra • Admin Portal</small>
+            </div>
+        </div>
+
+        <p class="menu-heading">WORKSPACE</p>
+
+        <nav class="sidebar-menu">
+            <a href="index.html">▦ Dashboard Overview</a>
+            <a href="students.html">♟ Students</a>
+            <a href="enquiries.html">✉ Enquiries</a>
+            <a href="counselling.html">◷ Counselling</a>
+            <a href="documents.html">▤ Documents</a>
+            <a href="colleges.html">♧ College Directory</a>
+            <a href="admission-updates.html">◎ Admission Updates</a>
+            <a href="india-abroad.html">✈ India & Abroad</a>
+            <a href="academic-profile.html">▣ 12th / PCB Details</a>
+            <a href="webinars.html">▣ Webinars & Workshops</a>
+            <a href="reports.html">▤ Spreadsheet / Reports</a>
+            <a href="college-preferences.html" class="active">★ College Preferences</a>
+            <a href="merit-list.html">☰ Merit List Management</a>
+            <a href="seat-allotment.html">◉ Seat Allotment Rounds</a>
+            <a href="admission-tracking.html">✓ Admission Tracking</a>
+            <a href="services.html">₹ Free & Paid Services</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            Demo Interface • Sample data only<br>
+            MBBS Admission Facilitation – Maharashtra
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <small>Workspace / College Preference Management</small>
+                <h2>College Preference Management</h2>
+            </div>
+
+            <div class="admin-profile">
+                <div class="admin-avatar">AD</div>
+                <div>
+                    <strong>Administrator</strong>
+                    <small>Demo account</small>
+                </div>
+            </div>
+        </header>
+
+        <div class="demo-notice">
+            ⚠ DEMO PREVIEW — All names, numbers and records shown here are fictional sample data.
+            This dashboard is a visual prototype, not connected to a live database.
+        </div>
+
+        <!-- COLLEGE PREFERENCES TABLE -->
+
+        <section class="panel">
+
+            <div class="reports-header">
+                <div>
+                    <h3>College Preference Management</h3>
+                    <p>Manage student choices using the brochure's selection factors: NEET rank, category, cutoff, fees and location.</p>
+                </div>
+
+                <button class="export-btn" onclick="alert('Add Preference form will be connected with Django backend.')">
+                    + Add Preference
+                </button>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>STUDENT</th>
+                            <th>PREFERENCE ORDER</th>
+                            <th>COLLEGE CATEGORY</th>
+                            <th>SELECTION FACTORS</th>
+                            <th>STATUS</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td><strong>Aarav Patil</strong></td>
+                            <td>1. Government<br>2. Municipal<br>3. Private</td>
+                            <td>Government / Municipal</td>
+                            <td>Rank · Category · Fees · Location</td>
+                            <td><span class="status-badge submitted">Submitted</span></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>Saanvi Deshmukh</strong></td>
+                            <td>1. Government<br>2. Minority<br>3. Private</td>
+                            <td>Government / Minority</td>
+                            <td>Rank · Cutoff · Fees</td>
+                            <td><span class="status-badge pending">Needs review</span></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>Vivaan Sharma</strong></td>
+                            <td>1. Municipal<br>2. Private</td>
+                            <td>Municipal / Private</td>
+                            <td>Category · Location · Fees</td>
+                            <td><span class="status-badge review">Draft</span></td>
+                        </tr>
+
+                    </tbody>
+                </table>
+
+            </div>
+
+            <p class="reports-note">
+                College choices and availability shown are illustrative.
+                Confirm current-year official seat matrix and rules before counselling.
+            </p>
+
+        </section>
+
+        <!-- COLLEGE CATEGORIES -->
+
+        <div class="preference-grid">
+
+            <section class="panel">
+
+                <h3>College Categories</h3>
+
+                <div class="category-item">
+                    <strong>Government Medical Colleges</strong>
+                    <p>Preference category 1 in the sample workflow.</p>
+                </div>
+
+                <div class="category-item">
+                    <strong>Municipal Corporation Colleges</strong>
+                    <p>Separate category for preference planning.</p>
+                </div>
+
+            </section>
+
+            <section class="panel">
+
+                <h3>Additional Categories</h3>
+
+                <div class="category-item">
+                    <strong>Private Medical Colleges</strong>
+                    <p>Compare verified fee and seat information.</p>
+                </div>
+
+                <div class="category-item">
+                    <strong>Minority Colleges</strong>
+                    <p>Check applicable eligibility and admission rules.</p>
+                </div>
+
+            </section>
+
+        </div>
+
+        <footer>
+            MBBS Admission Facilitation – Maharashtra | Dashboard UI Demo
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

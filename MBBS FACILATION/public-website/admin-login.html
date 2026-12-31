@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | MBBS Admission Facilitation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+
+    <div class="login-container">
+
+        <div class="login-logo">
+            <h2>MBBS <span>FACILITATION</span></h2>
+            <p>Maharashtra Admission Guidance</p>
+        </div>
+
+        <div class="login-card">
+            <div class="login-icon">🛡️</div>
+
+            <h1>Admin Login</h1>
+            <p>Sign in to access the administration portal.</p>
+
+            <form id="adminLoginForm">
+
+                <label>Email Address</label>
+                <input type="email" id="adminEmail"
+                    placeholder="Enter admin email" required>
+
+                <label>Password</label>
+                <input type="password" id="adminPassword"
+                    placeholder="Enter password" required>
+
+                <button type="submit">Login to Dashboard</button>
+
+                <p id="adminMessage"></p>
+            </form>
+
+            <a href="index.html" class="back-home">← Back to Website</a>
+        </div>
+
+    </div>
+
+    <script>
+document.getElementById("adminLoginForm")
+.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+   window.location.href = "/index.html";
+});
+</script>
+
+</body>
+</html>

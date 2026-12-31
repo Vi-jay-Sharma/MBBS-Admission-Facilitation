@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrator Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-logo">M</div>
+            <div>
+                <h3>MBBS Admission</h3>
+                <p>Facilitation</p>
+                <small>Maharashtra • Admin Portal</small>
+            </div>
+        </div>
+
+        <p class="menu-heading">WORKSPACE</p>
+
+        <nav class="sidebar-menu">
+            <a href="index.html">▦ Dashboard Overview</a>
+            <a href="students.html">♟ Students</a>
+            <a href="enquiries.html">✉ Enquiries</a>
+            <a href="counselling.html">◷ Counselling</a>
+            <a href="documents.html">▤ Documents</a>
+            <a href="colleges.html">♧ College Directory</a>
+            <a href="admission-updates.html">◎ Admission Updates</a>
+            <a href="india-abroad.html">✈ India & Abroad</a>
+            <a href="academic-profile.html">▣ 12th / PCB Details</a>
+            <a href="webinars.html">▣ Webinars & Workshops</a>
+            <a href="reports.html">▤ Spreadsheet / Reports</a>
+            <a href="college-preferences.html">★ College Preferences</a>
+            <a href="merit-list.html">☰ Merit List Management</a>
+            <a href="seat-allotment.html">◉ Seat Allotment Rounds</a>
+            <a href="admission-tracking.html">✓ Admission Tracking</a>
+            <a href="services.html">₹ Free & Paid Services</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <small>Workspace / Administrator Profile</small>
+                <h2>Administrator Profile</h2>
+            </div>
+
+            <a href="index.html" class="primary-btn">
+                Back to Dashboard
+            </a>
+        </header>
+
+        <div class="demo-notice">
+            DEMO PREVIEW — Administrator account information.
+        </div>
+
+        <section class="panel" style="padding:25px;">
+
+            <div style="display:flex;align-items:center;gap:20px;">
+                <div class="admin-avatar" style="width:65px;height:65px;font-size:22px;">
+                    AD
+                </div>
+
+                <div>
+                    <h2 style="color:#941b2b;">Administrator</h2>
+                    <p>Admin Account</p>
+                    <span class="status approved">Active</span>
+                </div>
+            </div>
+
+            <hr style="margin:25px 0;border:0;border-top:1px solid #eee;">
+
+            <h3>Account Information</h3>
+
+            <p style="margin-top:15px;">Name: Administrator</p>
+            <p style="margin-top:12px;">Role: Super Admin</p>
+            <p style="margin-top:12px;">Email: admin@example.com (Demo)</p>
+            <p style="margin-top:12px;">Account Status: Active</p>
+
+            <hr style="margin:25px 0;border:0;border-top:1px solid #eee;">
+
+            <h3>Account Settings</h3>
+
+            <button class="primary-btn"
+                onclick="alert('Password settings will be available after backend integration.')">
+                Change Password
+            </button>
+
+            <button class="primary-btn"
+                style="margin-left:10px;"
+                onclick="alert('Logout will be connected with Django authentication.')">
+                Logout
+            </button>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>

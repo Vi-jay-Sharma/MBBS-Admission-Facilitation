@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spreadsheet & Reports | MBBS Admission Facilitation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-logo">M</div>
+            <div>
+                <h3>MBBS Admission</h3>
+                <p>Facilitation</p>
+                <small>Maharashtra • Admin Portal</small>
+            </div>
+        </div>
+
+        <p class="menu-heading">WORKSPACE</p>
+
+        <nav class="sidebar-menu">
+            <a href="index.html">▦ Dashboard Overview</a>
+            <a href="students.html">♟ Students</a>
+            <a href="enquiries.html">✉ Enquiries</a>
+            <a href="counselling.html">◷ Counselling</a>
+            <a href="documents.html">▤ Documents</a>
+            <a href="colleges.html">♧ College Directory</a>
+            <a href="admission-updates.html">◎ Admission Updates</a>
+            <a href="india-abroad.html">✈ India & Abroad</a>
+            <a href="academic-profile.html">▣ 12th / PCB Details</a>
+            <a href="webinars.html">▣ Webinars & Workshops</a>
+            <a href="reports.html" class="active">▤ Spreadsheet / Reports</a>
+            <a href="college-preferences.html">★ College Preferences</a>
+            <a href="merit-list.html">☰ Merit List Management</a>
+            <a href="seat-allotment.html">◉ Seat Allotment Rounds</a>
+            <a href="admission-tracking.html">✓ Admission Tracking</a>
+            <a href="services.html">₹ Free & Paid Services</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            Demo Interface • Sample data only<br>
+            MBBS Admission Facilitation – Maharashtra
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <small>Workspace / Spreadsheet & Reports</small>
+                <h2>Spreadsheet & Reports</h2>
+            </div>
+
+            <div class="admin-profile">
+                <div class="admin-avatar">AD</div>
+                <div>
+                    <strong>Administrator</strong>
+                    <small>Demo account</small>
+                </div>
+            </div>
+        </header>
+
+        <div class="demo-notice">
+            ⚠ DEMO PREVIEW — All names, numbers and records shown here are fictional sample data.
+            This dashboard is a visual prototype, not connected to a live database.
+        </div>
+
+        <!-- REPORTS PANEL -->
+        <section class="panel">
+
+            <div class="reports-header">
+                <div>
+                    <h3>Spreadsheet & Reports</h3>
+                    <p>Export the visible sample student list as a CSV file that opens in Excel or spreadsheet apps.</p>
+                </div>
+
+                <button class="export-btn" id="exportStudentBtn">
+                    ↓ Export Student Spreadsheet
+                </button>
+            </div>
+
+            <div class="table-container">
+
+                <table id="studentReportTable">
+
+                    <thead>
+                        <tr>
+                            <th>STUDENT NAME</th>
+                            <th>EMAIL</th>
+                            <th>NEET SCORE</th>
+                            <th>RANK</th>
+                            <th>CATEGORY</th>
+                            <th>DOMICILE</th>
+                            <th>STATUS</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Aarav Patil</td>
+                            <td>aarav.demo@example.com</td>
+                            <td>612</td>
+                            <td>18,420</td>
+                            <td>OPEN</td>
+                            <td>Maharashtra</td>
+                            <td>Profile complete</td>
+                        </tr>
+
+                        <tr>
+                            <td>Saanvi Deshmukh</td>
+                            <td>saanvi.demo@example.com</td>
+                            <td>584</td>
+                            <td>32,105</td>
+                            <td>OBC</td>
+                            <td>Maharashtra</td>
+                            <td>Documents pending</td>
+                        </tr>
+
+                        <tr>
+                            <td>Vivaan Sharma</td>
+                            <td>vivaan.demo@example.com</td>
+                            <td>556</td>
+                            <td>48,760</td>
+                            <td>EWS</td>
+                            <td>Maharashtra</td>
+                            <td>Under review</td>
+                        </tr>
+
+                        <tr>
+                            <td>Anaya Kulkarni</td>
+                            <td>anaya.demo@example.com</td>
+                            <td>631</td>
+                            <td>12,890</td>
+                            <td>OPEN</td>
+                            <td>Maharashtra</td>
+                            <td>Counselling booked</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p class="reports-note">
+                This demo export contains fictional sample records only.
+                Live spreadsheet sync and secure role-based access will be implemented with the backend.
+            </p>
+
+        </section>
+
+        <footer>
+            MBBS Admission Facilitation – Maharashtra | Dashboard UI Demo
+        </footer>
+
+    </main>
+
+</div>
+
+<script>
+    // Export student records to CSV
+    document.getElementById("exportStudentBtn").addEventListener("click", function () {
+
+        const table = document.getElementById("studentReportTable");
+        const rows = Array.from(table.querySelectorAll("tr"));
+
+        const csv = rows.map(row => {
+            const cells = Array.from(row.querySelectorAll("th, td"));
+
+            return cells.map(cell => {
+                let value = cell.innerText.trim();
+                value = value.replace(/"/g, '""');
+                return `"${value}"`;
+            }).join(",");
+        }).join("\n");
+
+        const blob = new Blob(["\uFEFF" + csv], {
+            type: "text/csv;charset=utf-8;"
+        });
+
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+
+        link.href = url;
+        link.download = "MBBS_Student_Report.csv";
+
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+
+        URL.revokeObjectURL(url);
+    });
+</script>
+
+</body>
+</html>
