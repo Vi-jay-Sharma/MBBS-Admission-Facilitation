@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NEET Counselling | Admission Board</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f8f9fb;
+            color: #333;
+        }
+
+        .neet-hero {
+            padding: 85px 8%;
+            text-align: center;
+            background: linear-gradient(135deg, #fff0f0, #ffffff);
+        }
+
+        .neet-hero h1 {
+            font-size: 42px;
+            color: #a51d2d;
+            margin-bottom: 15px;
+        }
+
+        .neet-hero p {
+            max-width: 800px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        .neet-btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 28px;
+            background: #a51d2d;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .neet-section {
+            padding: 55px 8%;
+        }
+
+        .neet-section h2 {
+            text-align: center;
+            color: #a51d2d;
+            margin-bottom: 30px;
+        }
+
+        .neet-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+        }
+
+        .neet-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+        }
+
+        .neet-card h3 {
+            color: #a51d2d;
+        }
+
+        .neet-card p {
+            line-height: 1.7;
+        }
+
+        .neet-card a {
+            display: inline-block;
+            margin-top: 10px;
+            color: #a51d2d;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .neet-list {
+            max-width: 850px;
+            margin: auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+        }
+
+        .neet-list li {
+            margin-bottom: 15px;
+            line-height: 1.7;
+        }
+
+        .neet-form {
+            max-width: 850px;
+            margin: auto;
+            padding: 35px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+        }
+
+        .neet-form label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .neet-form input,
+        .neet-form select,
+        .neet-form textarea {
+            width: 100%;
+            padding: 13px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        .neet-form input:focus,
+        .neet-form select:focus,
+        .neet-form textarea:focus {
+            outline: none;
+            border-color: #a51d2d;
+        }
+
+        .neet-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .neet-form button {
+            padding: 14px 30px;
+            background: #a51d2d;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .neet-form button:hover {
+            background: #801525;
+        }
+
+        .neet-note {
+            max-width: 850px;
+            margin: 25px auto 0;
+            padding: 18px;
+            background: #fff4e5;
+            border-left: 4px solid #d28a20;
+            line-height: 1.7;
+        }
+
+        .neet-footer {
+            background: #252525;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media(max-width: 650px) {
+            .neet-hero h1 {
+                font-size: 30px;
+            }
+
+            .neet-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .neet-form {
+                padding: 22px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <span>ADMISSION</span> BOARD
+            <small>Medical | Engineering | Abroad Admissions</small>
+        </div>
+
+        <nav id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#admission">MBBS Info</a>
+            <a href="engineering-info.html">Engg Info</a>
+            <a href="index.html#abroad">Abroad</a>
+            <a href="index.html#contact">Contact Us</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="student-login.html" class="student-login">
+                Student Login
+            </a>
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="neet-hero">
+
+        <h1>NEET UG Counselling Guidance</h1>
+
+        <p>
+            Get guidance for the NEET UG admission and counselling
+            process. Understand All India Quota, Maharashtra State
+            Counselling, college choices, eligibility and admission
+            procedures to plan your medical career.
+        </p>
+
+        <a href="#neet-enquiry" class="neet-btn">
+            Get Counselling Guidance
+        </a>
+
+    </section>
+
+
+    <!-- COUNSELLING OVERVIEW -->
+
+    <section class="neet-section">
+
+        <h2>Understand NEET Counselling</h2>
+
+        <div class="neet-grid">
+
+            <div class="neet-card">
+                <h3>01. NEET Result</h3>
+
+                <p>
+                    Check your NEET UG result, score, qualifying
+                    status and All India Rank.
+                </p>
+            </div>
+
+            <div class="neet-card">
+                <h3>02. Counselling Registration</h3>
+
+                <p>
+                    Register for the applicable counselling
+                    authority and complete the required details.
+                </p>
+            </div>
+
+            <div class="neet-card">
+                <h3>03. Choice Filling</h3>
+
+                <p>
+                    Select and arrange your preferred medical
+                    colleges according to your priorities.
+                </p>
+            </div>
+
+            <div class="neet-card">
+                <h3>04. Seat Allotment</h3>
+
+                <p>
+                    Check your allotted college and seat
+                    according to rank, preferences and availability.
+                </p>
+            </div>
+
+            <div class="neet-card">
+                <h3>05. Document Verification</h3>
+
+                <p>
+                    Complete the required document verification
+                    as instructed by the counselling authority.
+                </p>
+            </div>
+
+            <div class="neet-card">
+                <h3>06. Admission Confirmation</h3>
+
+                <p>
+                    Complete the admission formalities and report
+                    to the allotted college within the official deadline.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- COUNSELLING TYPES -->
+
+    <section class="neet-section">
+
+        <h2>Types of NEET Counselling</h2>
+
+        <div class="neet-grid">
+
+            <div class="neet-card">
+
+                <h3>All India Quota (AIQ)</h3>
+
+                <p>
+                    Counselling for eligible All India Quota seats
+                    in participating medical colleges is conducted
+                    by the Medical Counselling Committee (MCC).
+                </p>
+
+                <a href="https://mcc.nic.in/" target="_blank">
+                    MCC Official Website →
+                </a>
+
+            </div>
+
+
+            <div class="neet-card">
+
+                <h3>Maharashtra State Counselling</h3>
+
+                <p>
+                    Maharashtra State counselling is conducted
+                    through the State Common Entrance Test Cell
+                    for participating state quota seats and
+                    applicable institutional seats.
+                </p>
+
+                <a href="https://cetcell.mahacet.org/" target="_blank">
+                    Maharashtra CET Cell →
+                </a>
+
+            </div>
+
+
+            <div class="neet-card">
+
+                <h3>Deemed University Counselling</h3>
+
+                <p>
+                    Eligible candidates can explore participating
+                    deemed universities through the applicable
+                    MCC counselling process.
+                </p>
+
+                <a href="https://mcc.nic.in/" target="_blank">
+                    Counselling Information →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ELIGIBILITY -->
+
+    <section class="neet-section">
+
+        <h2>NEET UG Eligibility Criteria</h2>
+
+        <div class="neet-list">
+
+            <ul>
+
+                <li>
+                    Candidates must meet the educational qualification
+                    requirements specified in the current NEET UG
+                    information bulletin.
+                </li>
+
+                <li>
+                    Candidates should have studied the required
+                    subjects, generally Physics, Chemistry, Biology
+                    or Biotechnology and English.
+                </li>
+
+                <li>
+                    The minimum age requirement is 17 years by
+                    31 December of the admission year.
+                </li>
+
+                <li>
+                    Minimum qualifying examination marks and
+                    category requirements must follow the applicable
+                    official rules.
+                </li>
+
+                <li>
+                    Candidates must qualify NEET UG according to
+                    the applicable examination criteria.
+                </li>
+
+                <li>
+                    State quota eligibility, domicile and reservation
+                    conditions may differ according to state rules.
+                </li>
+
+            </ul>
+
+            <p>
+                <strong>Important:</strong>
+                Candidates should verify the latest NEET UG
+                information bulletin and counselling notices
+                before applying.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- DOCUMENTS -->
+
+    <section class="neet-section">
+
+        <h2>Documents Required for NEET Counselling</h2>
+
+        <div class="neet-list">
+
+            <ul>
+
+                <li>NEET UG Admit Card</li>
+
+                <li>NEET UG Scorecard / Rank Letter</li>
+
+                <li>Class 10 Marksheet and Certificate</li>
+
+                <li>Class 12 Marksheet and Certificate</li>
+
+                <li>Valid Identity Proof</li>
+
+                <li>Passport Size Photographs</li>
+
+                <li>Domicile Certificate, if applicable</li>
+
+                <li>Category Certificate, if applicable</li>
+
+                <li>Other documents specified by the counselling authority</li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+
+    <!-- COUNSELLING SUPPORT -->
+
+    <section class="neet-section">
+
+        <h2>How We Support Your Counselling Journey</h2>
+
+        <div class="neet-grid">
+
+            <div class="neet-card">
+                <h3>College Guidance</h3>
+
+                <p>
+                    Explore medical colleges and understand
+                    available admission options.
+                </p>
+            </div>
+
+            <div class="neet-card">
+                <h3>Choice Filling Support</h3>
+
+                <p>
+                    Understand college preferences and
+                    choice-filling procedures.
+                </p>
+            </div>
+
+            <div class="neet-card">
+                <h3>Document Assistance</h3>
+
+                <p>
+                    Understand the documents required
+                    during counselling and admission.
+                </p>
+            </div>
+
+            <div class="neet-card">
+                <h3>Admission Updates</h3>
+
+                <p>
+                    Stay informed about important counselling
+                    announcements and admission stages.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ENQUIRY FORM -->
+
+    <section class="neet-section" id="neet-enquiry">
+
+        <h2>Get NEET Counselling Guidance</h2>
+
+        <p style="text-align:center; margin-bottom:30px;">
+            Fill in your details to request admission counselling guidance.
+        </p>
+
+
+        <form class="neet-form"
+              onsubmit="event.preventDefault(); alert('Thank you! Your enquiry demo has been submitted successfully.');">
+
+            <h3 style="color:#a51d2d;">
+                Student Details
+            </h3>
+
+            <div class="neet-row">
+
+                <div>
+                    <label>Student Name *</label>
+
+                    <input type="text"
+                           placeholder="Enter student full name"
+                           required>
+                </div>
+
+                <div>
+                    <label>Student Phone Number *</label>
+
+                    <input type="tel"
+                           pattern="[0-9]{10}"
+                           maxlength="10"
+                           placeholder="Enter 10-digit mobile number"
+                           required>
+                </div>
+
+            </div>
+
+
+            <h3 style="color:#a51d2d;">
+                Parent Details
+            </h3>
+
+            <div class="neet-row">
+
+                <div>
+                    <label>Parent Name *</label>
+
+                    <input type="text"
+                           placeholder="Enter parent full name"
+                           required>
+                </div>
+
+                <div>
+                    <label>Parent Phone Number *</label>
+
+                    <input type="tel"
+                           pattern="[0-9]{10}"
+                           maxlength="10"
+                           placeholder="Enter 10-digit mobile number"
+                           required>
+                </div>
+
+            </div>
+
+
+            <h3 style="color:#a51d2d;">
+                Contact Information
+            </h3>
+
+            <label>Email ID *</label>
+
+            <input type="email"
+                   placeholder="Enter email address"
+                   required>
+
+
+            <div class="neet-row">
+
+                <div>
+                    <label>City *</label>
+
+                    <input type="text"
+                           placeholder="Enter city"
+                           required>
+                </div>
+
+                <div>
+                    <label>Place *</label>
+
+                    <input type="text"
+                           placeholder="Enter place"
+                           required>
+                </div>
+
+            </div>
+
+
+            <h3 style="color:#a51d2d;">
+                Admission Requirements
+            </h3>
+
+            <label>Looking For *</label>
+
+            <select required>
+
+                <option value="">
+                    Select Your Category
+                </option>
+
+                <option value="Engineering">
+                    Engineering
+                </option>
+
+                <option value="Medical">
+                    Medical
+                </option>
+
+                <option value="Abroad">
+                    Abroad
+                </option>
+
+                <option value="Others">
+                    Others
+                </option>
+
+            </select>
+
+
+            <label>NEET Score (Optional)</label>
+
+            <input type="number"
+                   min="0"
+                   max="720"
+                   placeholder="Enter your NEET score">
+
+
+            <label>Your Message (Optional)</label>
+
+            <textarea rows="5"
+                      placeholder="Write your counselling requirements..."></textarea>
+
+
+            <button type="submit">
+                Submit Enquiry
+            </button>
+
+        </form>
+
+
+        <div class="neet-note">
+
+            <strong>Note:</strong>
+            Admission Board provides admission guidance.
+            Official counselling registration, seat allotment
+            and admission decisions are handled by the respective
+            counselling authorities.
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="neet-footer">
+
+        <p>
+            © 2027 Admission Board. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>  

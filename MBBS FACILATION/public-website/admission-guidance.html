@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admission Guidance | Admission Board</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f8f9fb;
+            color: #333;
+        }
+
+        .guidance-hero {
+            padding: 85px 8%;
+            text-align: center;
+            background: linear-gradient(135deg, #fff0f0, #ffffff);
+        }
+
+        .guidance-hero h1 {
+            font-size: 42px;
+            color: #a51d2d;
+            margin-bottom: 15px;
+        }
+
+        .guidance-hero p {
+            max-width: 800px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        .guidance-btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 28px;
+            background: #a51d2d;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .guidance-section {
+            padding: 55px 8%;
+        }
+
+        .guidance-section h2 {
+            text-align: center;
+            color: #a51d2d;
+            margin-bottom: 30px;
+        }
+
+        .guidance-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+        }
+
+        .guidance-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+        }
+
+        .guidance-card h3 {
+            color: #a51d2d;
+        }
+
+        .guidance-card p {
+            line-height: 1.7;
+        }
+
+        .guidance-form {
+            max-width: 850px;
+            margin: auto;
+            padding: 35px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+        }
+
+        .guidance-form label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .guidance-form input,
+        .guidance-form select,
+        .guidance-form textarea {
+            width: 100%;
+            padding: 13px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        .guidance-form input:focus,
+        .guidance-form select:focus,
+        .guidance-form textarea:focus {
+            outline: none;
+            border-color: #a51d2d;
+        }
+
+        .guidance-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .guidance-form button {
+            padding: 14px 30px;
+            background: #a51d2d;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .guidance-form button:hover {
+            background: #801525;
+        }
+
+        .guidance-footer {
+            background: #252525;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media(max-width: 650px) {
+            .guidance-hero h1 {
+                font-size: 30px;
+            }
+
+            .guidance-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .guidance-form {
+                padding: 22px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <span>ADMISSION</span> BOARD
+            <small>Medical | Engineering | Abroad Admissions</small>
+        </div>
+
+        <nav id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#admission">MBBS Info</a>
+            <a href="engineering-info.html">Engg Info</a>
+            <a href="index.html#abroad">Abroad</a>
+            <a href="index.html#contact">Contact Us</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="student-login.html" class="student-login">
+                Student Login
+            </a>
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="guidance-hero">
+
+        <h1>Complete Admission Guidance</h1>
+
+        <p>
+            Make the right decision for your future with professional
+            admission guidance. Explore Medical, Engineering, Abroad
+            and other educational opportunities with proper assistance
+            throughout your admission journey.
+        </p>
+
+        <a href="#guidance-enquiry" class="guidance-btn">
+            Get Free Guidance
+        </a>
+
+    </section>
+
+
+    <!-- ADMISSION CATEGORIES -->
+
+    <section class="guidance-section">
+
+        <h2>Explore Admission Categories</h2>
+
+        <div class="guidance-grid">
+
+            <div class="guidance-card">
+                <h3>Medical Admission</h3>
+
+                <p>
+                    Get guidance regarding NEET eligibility, medical
+                    entrance examinations, counselling, college selection
+                    and admission procedures.
+                </p>
+            </div>
+
+
+            <div class="guidance-card">
+                <h3>Engineering Admission</h3>
+
+                <p>
+                    Explore JEE Main, JEE Advanced, MHT-CET and other
+                    engineering entrance examinations and college options.
+                </p>
+            </div>
+
+
+            <div class="guidance-card">
+                <h3>Study Abroad</h3>
+
+                <p>
+                    Explore international education opportunities,
+                    universities, entrance examinations and admission
+                    requirements in different countries.
+                </p>
+            </div>
+
+
+            <div class="guidance-card">
+                <h3>Other Courses</h3>
+
+                <p>
+                    Get admission guidance for other undergraduate,
+                    postgraduate and professional courses according
+                    to your interests.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+
+    <section class="guidance-section">
+
+        <h2>How We Help Students</h2>
+
+        <div class="guidance-grid">
+
+            <div class="guidance-card">
+                <h3>01. Understand Your Goals</h3>
+
+                <p>
+                    Understand your academic background,
+                    interests and future career goals.
+                </p>
+            </div>
+
+
+            <div class="guidance-card">
+                <h3>02. Course & College Selection</h3>
+
+                <p>
+                    Explore suitable courses, colleges and
+                    admission opportunities.
+                </p>
+            </div>
+
+
+            <div class="guidance-card">
+                <h3>03. Admission Assistance</h3>
+
+                <p>
+                    Get assistance regarding eligibility,
+                    applications and admission procedures.
+                </p>
+            </div>
+
+
+            <div class="guidance-card">
+                <h3>04. Counselling Support</h3>
+
+                <p>
+                    Receive guidance regarding counselling
+                    and important admission steps.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- STUDENT ENQUIRY FORM -->
+
+    <section class="guidance-section" id="guidance-enquiry">
+
+        <h2>Get Admission Guidance</h2>
+
+        <p style="text-align:center; margin-bottom:30px;">
+            Share your details and our admission guidance team
+            can contact you.
+        </p>
+
+
+        <form class="guidance-form"
+              onsubmit="event.preventDefault(); alert('Thank you! Your enquiry demo has been submitted successfully.');">
+
+            <!-- STUDENT DETAILS -->
+
+            <h3 style="color:#a51d2d;">
+                Student Details
+            </h3>
+
+            <div class="guidance-row">
+
+                <div>
+                    <label>Student Name *</label>
+
+                    <input type="text"
+                           placeholder="Enter student full name"
+                           required>
+                </div>
+
+
+                <div>
+                    <label>Student Phone Number *</label>
+
+                    <input type="tel"
+                           pattern="[0-9]{10}"
+                           maxlength="10"
+                           placeholder="Enter 10-digit mobile number"
+                           required>
+                </div>
+
+            </div>
+
+
+            <!-- PARENT DETAILS -->
+
+            <h3 style="color:#a51d2d;">
+                Parent Details
+            </h3>
+
+            <div class="guidance-row">
+
+                <div>
+                    <label>Parent Name *</label>
+
+                    <input type="text"
+                           placeholder="Enter parent full name"
+                           required>
+                </div>
+
+
+                <div>
+                    <label>Parent Phone Number *</label>
+
+                    <input type="tel"
+                           pattern="[0-9]{10}"
+                           maxlength="10"
+                           placeholder="Enter 10-digit mobile number"
+                           required>
+                </div>
+
+            </div>
+
+
+            <!-- CONTACT DETAILS -->
+
+            <h3 style="color:#a51d2d;">
+                Contact Information
+            </h3>
+
+            <label>Email ID *</label>
+
+            <input type="email"
+                   placeholder="Enter your email address"
+                   required>
+
+
+            <div class="guidance-row">
+
+                <div>
+                    <label>City *</label>
+
+                    <input type="text"
+                           placeholder="Enter your city"
+                           required>
+                </div>
+
+
+                <div>
+                    <label>Place *</label>
+
+                    <input type="text"
+                           placeholder="Enter your place"
+                           required>
+                </div>
+
+            </div>
+
+
+            <!-- CATEGORY -->
+
+            <h3 style="color:#a51d2d;">
+                Admission Requirements
+            </h3>
+
+            <label>Looking For *</label>
+
+            <select required>
+
+                <option value="">
+                    Select Your Category
+                </option>
+
+                <option value="Engineering">
+                    Engineering
+                </option>
+
+                <option value="Medical">
+                    Medical
+                </option>
+
+                <option value="Abroad">
+                    Abroad
+                </option>
+
+                <option value="Others">
+                    Others
+                </option>
+
+            </select>
+
+
+            <!-- MESSAGE -->
+
+            <label>Your Message (Optional)</label>
+
+            <textarea rows="5"
+                      placeholder="Tell us about your admission requirements..."></textarea>
+
+
+            <button type="submit">
+                Submit Enquiry
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="guidance-footer">
+
+        <p>
+            © 2027 Admission Board. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>

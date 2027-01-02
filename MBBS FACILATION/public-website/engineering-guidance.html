@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Engineering Admission Guidance | ADMISSION BOARD</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f8f9fc;
+    color: #333;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 2px 10px #ddd;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #a51e32;
+}
+
+.logo small {
+    display: block;
+    font-size: 11px;
+    color: #555;
+    margin-top: 4px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 8px;
+    font-size: 14px;
+}
+
+.nav-actions a {
+    display: inline-block;
+    padding: 11px 15px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 13px;
+    margin: 3px;
+}
+
+.student-login {
+    color: #a51e32;
+    border: 1px solid #a51e32;
+}
+
+.admin-login {
+    color: white;
+    background: #333;
+}
+
+.get-guidance {
+    background: #a51e32;
+    color: white;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(120deg, #a51e32, #751426);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* COMMON */
+
+.container {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    text-align: center;
+    color: #a51e32;
+    margin-bottom: 15px;
+    font-size: 27px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* EXAM CARDS */
+
+.exam-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.exam-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #ddd;
+    border-bottom: 4px solid #a51e32;
+    transition: 0.3s;
+}
+
+.exam-card:hover {
+    transform: translateY(-6px);
+}
+
+.exam-card h3 {
+    color: #a51e32;
+    margin-bottom: 12px;
+}
+
+.exam-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.exam-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #a51e32;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* ENGINEERING BRANCHES */
+
+.branch-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+}
+
+.branch-card {
+    background: white;
+    padding: 23px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #ddd;
+    border-left: 4px solid #a51e32;
+}
+
+.branch-card h3 {
+    color: #a51e32;
+    margin-bottom: 10px;
+}
+
+.branch-card p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* PROCESS */
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.process-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #ddd;
+    text-align: center;
+}
+
+.process-number {
+    background: #a51e32;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    font-weight: bold;
+}
+
+.process-card h3 {
+    color: #a51e32;
+    margin-bottom: 10px;
+}
+
+.process-card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* ELIGIBILITY */
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.info-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.info-card h3 {
+    color: #a51e32;
+    margin-bottom: 15px;
+}
+
+.info-card ul {
+    padding-left: 20px;
+    line-height: 2;
+}
+
+.note {
+    background: #fff1f2;
+    padding: 20px;
+    margin-top: 25px;
+    border-left: 4px solid #a51e32;
+    line-height: 1.7;
+}
+
+/* ENQUIRY FORM */
+
+.form-section {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #ddd;
+    max-width: 850px;
+    margin: 50px auto;
+}
+
+.form-section h2 {
+    text-align: center;
+    color: #a51e32;
+    margin-bottom: 12px;
+}
+
+.form-section > p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+button {
+    background: #a51e32;
+    color: white;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+}
+
+button:hover {
+    background: #851629;
+}
+
+/* FOOTER */
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 50px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 700px) {
+
+    .form-grid,
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    nav {
+        line-height: 2.5;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header class="navbar">
+
+    <div class="logo">
+        ADMISSION BOARD
+        <small>Medical | Engineering | Abroad Admissions</small>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About Us</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#admission">MBBS Info</a>
+        <a href="engineering-info.html">Engineering Info</a>
+        <a href="abroad-admission.html">Abroad</a>
+    </nav>
+
+    <div class="nav-actions">
+        <a href="student-login.html" class="student-login">Student Login</a>
+        <a href="admin-login.html" class="admin-login">Admin Login</a>
+        <a href="#enquiry" class="get-guidance">Get Guidance</a>
+    </div>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <h1>Engineering Admission Guidance</h1>
+
+    <p>
+        Explore engineering courses, entrance examinations and
+        college admission opportunities.
+        <br>
+        Get guidance to plan your engineering admission journey.
+    </p>
+
+</section>
+
+
+<!-- ENTRANCE EXAMS -->
+
+<section class="container">
+
+    <h2 class="section-title">Engineering Entrance Examinations</h2>
+
+    <p class="section-subtitle">
+        Explore popular entrance examinations for engineering admissions.
+    </p>
+
+    <div class="exam-grid">
+
+        <div class="exam-card">
+            <h3>JEE Main</h3>
+            <p>
+                National-level entrance examination used for admission
+                to NITs, IIITs and participating engineering institutions.
+            </p>
+            <a href="https://jeemain.nta.nic.in/" target="_blank">
+                Official Website →
+            </a>
+        </div>
+
+        <div class="exam-card">
+            <h3>JEE Advanced</h3>
+            <p>
+                Entrance examination for admission to undergraduate
+                programmes at IITs, subject to eligibility rules.
+            </p>
+            <a href="https://jeeadv.ac.in/" target="_blank">
+                Official Website →
+            </a>
+        </div>
+
+        <div class="exam-card">
+            <h3>MHT-CET</h3>
+            <p>
+                Maharashtra state entrance examination for engineering
+                and other professional courses.
+            </p>
+            <a href="https://cetcell.mahacet.org/" target="_blank">
+                Official Website →
+            </a>
+        </div>
+
+        <div class="exam-card">
+            <h3>BITSAT</h3>
+            <p>
+                Entrance examination for admission to eligible
+                undergraduate programmes at BITS campuses.
+            </p>
+            <a href="https://www.bitsadmission.com/" target="_blank">
+                Official Website →
+            </a>
+        </div>
+
+        <div class="exam-card">
+            <h3>VITEEE</h3>
+            <p>
+                Entrance examination for eligible B.Tech programmes
+                offered by VIT campuses.
+            </p>
+            <a href="https://viteee.vit.ac.in/" target="_blank">
+                Official Website →
+            </a>
+        </div>
+
+        <div class="exam-card">
+            <h3>COMEDK UGET</h3>
+            <p>
+                Entrance examination for undergraduate engineering
+                admissions in participating Karnataka colleges.
+            </p>
+            <a href="https://www.comedk.org/" target="_blank">
+                Official Website →
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ENGINEERING BRANCHES -->
+
+<section class="container">
+
+    <h2 class="section-title">Popular Engineering Branches</h2>
+
+    <p class="section-subtitle">
+        Explore different engineering fields before selecting your course.
+    </p>
+
+    <div class="branch-grid">
+
+        <div class="branch-card">
+            <h3>Computer Engineering</h3>
+            <p>Computing systems, software and programming technologies.</p>
+        </div>
+
+        <div class="branch-card">
+            <h3>Information Technology</h3>
+            <p>Software, information systems and digital technologies.</p>
+        </div>
+
+        <div class="branch-card">
+            <h3>Mechanical Engineering</h3>
+            <p>Machines, manufacturing and mechanical systems.</p>
+        </div>
+
+        <div class="branch-card">
+            <h3>Civil Engineering</h3>
+            <p>Construction, infrastructure and structural engineering.</p>
+        </div>
+
+        <div class="branch-card">
+            <h3>Electrical Engineering</h3>
+            <p>Electrical systems, power and electronic technologies.</p>
+        </div>
+
+        <div class="branch-card">
+            <h3>Electronics Engineering</h3>
+            <p>Electronic devices, circuits and communication systems.</p>
+        </div>
+
+        <div class="branch-card">
+            <h3>Artificial Intelligence</h3>
+            <p>Intelligent systems, machine learning and automation.</p>
+        </div>
+
+        <div class="branch-card">
+            <h3>Data Science</h3>
+            <p>Data analysis, statistics and computational methods.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ADMISSION PROCESS -->
+
+<section class="container">
+
+    <h2 class="section-title">Engineering Admission Process</h2>
+
+    <p class="section-subtitle">
+        Understand the general steps involved in engineering admissions.
+    </p>
+
+    <div class="process-grid">
+
+        <div class="process-card">
+            <div class="process-number">1</div>
+            <h3>Choose Engineering Branch</h3>
+            <p>
+                Explore different engineering fields according
+                to your interests.
+            </p>
+        </div>
+
+        <div class="process-card">
+            <div class="process-number">2</div>
+            <h3>Entrance Examination</h3>
+            <p>
+                Identify the relevant entrance examination
+                and check its eligibility.
+            </p>
+        </div>
+
+        <div class="process-card">
+            <div class="process-number">3</div>
+            <h3>Check Eligibility</h3>
+            <p>
+                Review academic qualifications and examination
+                requirements.
+            </p>
+        </div>
+
+        <div class="process-card">
+            <div class="process-number">4</div>
+            <h3>Counselling & Choice Filling</h3>
+            <p>
+                Participate in the applicable counselling
+                and select college preferences.
+            </p>
+        </div>
+
+        <div class="process-card">
+            <div class="process-number">5</div>
+            <h3>Seat Allotment</h3>
+            <p>
+                Check allotment results and follow the
+                applicable admission instructions.
+            </p>
+        </div>
+
+        <div class="process-card">
+            <div class="process-number">6</div>
+            <h3>Confirm Admission</h3>
+            <p>
+                Complete document verification and other
+                required admission formalities.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ELIGIBILITY -->
+
+<section class="container">
+
+    <h2 class="section-title">Engineering Admission Requirements</h2>
+
+    <div class="info-grid">
+
+        <div class="info-card">
+
+            <h3>Eligibility Criteria</h3>
+
+            <ul>
+                <li>Must meet the required 10+2 qualification.</li>
+                <li>Physics and Mathematics are required for many B.Tech programmes.</li>
+                <li>Additional subject requirements depend on the course and authority.</li>
+                <li>Minimum marks depend on the examination and admission rules.</li>
+                <li>Entrance examination requirements vary by institution.</li>
+            </ul>
+
+        </div>
+
+        <div class="info-card">
+
+            <h3>Documents Required</h3>
+
+            <ul>
+                <li>10th Marksheet</li>
+                <li>12th Marksheet</li>
+                <li>Entrance Exam Scorecard</li>
+                <li>Entrance Exam Admit Card</li>
+                <li>Domicile Certificate, if applicable</li>
+                <li>Category Certificate, if applicable</li>
+                <li>Identity Proof</li>
+                <li>Passport Size Photographs</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <div class="note">
+
+        <strong>Important Note:</strong>
+        Eligibility, entrance examination requirements, seat allotment
+        and admission procedures may differ by institution, course
+        and counselling authority. Always verify the latest official
+        admission brochure.
+
+    </div>
+
+</section>
+
+
+<!-- ENQUIRY FORM -->
+
+<section class="form-section" id="enquiry">
+
+    <h2>Get Engineering Admission Guidance</h2>
+
+    <p>
+        Fill in your details to enquire about engineering admission support.
+    </p>
+
+    <form onsubmit="submitEnquiry(event)">
+
+        <div class="form-grid">
+
+            <div class="form-group">
+                <label>Student Name *</label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-group">
+                <label>Student Phone Number *</label>
+                <input type="tel" pattern="[0-9]{10}" maxlength="10" required>
+            </div>
+
+            <div class="form-group">
+                <label>Parent Name *</label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-group">
+                <label>Parent Phone Number *</label>
+                <input type="tel" pattern="[0-9]{10}" maxlength="10" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email ID *</label>
+                <input type="email" required>
+            </div>
+
+            <div class="form-group">
+                <label>City *</label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-group">
+                <label>Place *</label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-group">
+                <label>Looking For *</label>
+
+                <select required>
+                    <option value="">Select Category</option>
+                    <option>Engineering</option>
+                    <option>Medical</option>
+                    <option>Abroad</option>
+                    <option>Others</option>
+                </select>
+
+            </div>
+
+            <div class="form-group full-width">
+                <label>Your Message (Optional)</label>
+
+                <textarea rows="4"
+                placeholder="Tell us about your preferred engineering branch or college"></textarea>
+
+            </div>
+
+            <div class="full-width">
+
+                <button type="submit">Submit Enquiry</button>
+
+            </div>
+
+        </div>
+
+    </form>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>© 2027 ADMISSION BOARD. All Rights Reserved.</p>
+
+</footer>
+
+
+<script>
+
+function submitEnquiry(event) {
+
+    event.preventDefault();
+
+    alert("Thank you! Your Engineering Admission enquiry has been submitted successfully.");
+
+    event.target.reset();
+
+}
+
+</script>
+
+</body>
+</html>

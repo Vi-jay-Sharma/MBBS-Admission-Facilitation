@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>College Selection Guidance | Admission Board</title>
+<link rel="stylesheet" href="../style.css">
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f8f9fb;
+        color: #333;
+    }
+
+    .college-hero {
+        text-align: center;
+        padding: 85px 8%;
+        background: linear-gradient(135deg, #fff0f0, #fff);
+    }
+
+    .college-hero h1 {
+        color: #a51d2d;
+        font-size: 42px;
+    }
+
+    .college-hero p {
+        max-width: 800px;
+        margin: 20px auto;
+        line-height: 1.8;
+    }
+
+    .primary-btn {
+        display: inline-block;
+        padding: 14px 28px;
+        background: #a51d2d;
+        color: white;
+        border-radius: 6px;
+        text-decoration: none;
+    }
+
+    .college-section {
+        padding: 55px 8%;
+    }
+
+    .college-section h2 {
+        text-align: center;
+        color: #a51d2d;
+        margin-bottom: 30px;
+    }
+
+    .college-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 22px;
+    }
+
+    .college-card {
+        background: white;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    }
+
+    .college-card h3 {
+        color: #a51d2d;
+    }
+
+    .college-card p {
+        line-height: 1.7;
+    }
+
+    .college-list {
+        max-width: 950px;
+        margin: auto;
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    }
+
+    .college-list li {
+        margin-bottom: 15px;
+        line-height: 1.7;
+    }
+
+    .college-form {
+        max-width: 850px;
+        margin: auto;
+        padding: 35px;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    }
+
+    .college-form label {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 8px;
+    }
+
+    .college-form input,
+    .college-form select,
+    .college-form textarea {
+        width: 100%;
+        padding: 13px;
+        margin-bottom: 20px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 15px;
+    }
+
+    .college-form button {
+        padding: 14px 30px;
+        background: #a51d2d;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+    }
+
+    .college-note {
+        max-width: 850px;
+        margin: 25px auto;
+        padding: 18px;
+        background: #fff4e5;
+        border-left: 4px solid #d28a20;
+        line-height: 1.7;
+    }
+
+    footer {
+        background: #252525;
+        color: white;
+        text-align: center;
+        padding: 25px;
+    }
+
+    @media(max-width: 650px) {
+        .college-hero h1 {
+            font-size: 30px;
+        }
+
+        .form-row {
+            grid-template-columns: 1fr;
+            gap: 0;
+        }
+
+        .college-form {
+            padding: 22px;
+        }
+    }
+</style>
+
+</head>
+
+<body>
+
+
+<!-- HEADER -->
+
+<header class="navbar">
+
+    <div class="logo">
+        <span>ADMISSION</span> BOARD
+        <small>Medical | Engineering | Abroad Admissions</small>
+    </div>
+
+    <nav id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About Us</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#admission">MBBS Info</a>
+        <a href="engineering-info.html">Engg Info</a>
+        <a href="index.html#abroad">Abroad</a>
+        <a href="index.html#contact">Contact Us</a>
+    </nav>
+
+    <div class="nav-actions">
+        <a href="student-login.html" class="student-login">
+            Student Login
+        </a>
+    </div>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="college-hero">
+
+    <h1>Medical College Selection Guidance</h1>
+
+    <p>
+        Find suitable medical colleges according to your NEET
+        score, rank, category, budget and admission preferences.
+        Explore government, private and deemed medical colleges
+        across India.
+    </p>
+
+    <a href="#college-enquiry" class="primary-btn">
+        Get College Guidance
+    </a>
+
+</section>
+
+
+<!-- COLLEGE CATEGORIES -->
+
+<section class="college-section">
+
+    <h2>Explore Medical College Categories</h2>
+
+    <div class="college-grid">
+
+        <div class="college-card">
+            <h3>Government Medical Colleges</h3>
+
+            <p>
+                Explore government medical colleges and
+                understand applicable admission and
+                counselling options.
+            </p>
+        </div>
+
+        <div class="college-card">
+            <h3>Private Medical Colleges</h3>
+
+            <p>
+                Understand private medical college options,
+                fee structures and admission procedures.
+            </p>
+        </div>
+
+        <div class="college-card">
+            <h3>All India Colleges</h3>
+
+            <p>
+                Explore medical colleges across different
+                states and available admission pathways.
+            </p>
+        </div>
+
+        <div class="college-card">
+            <h3>Maharashtra Colleges</h3>
+
+            <p>
+                Explore medical colleges in Maharashtra
+                and understand state counselling options.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- GOVERNMENT COLLEGES -->
+
+<section class="college-section">
+
+    <h2>Government Medical Colleges</h2>
+
+    <div class="college-grid">
+
+        <div class="college-card">
+            <h3>AIIMS Delhi</h3>
+            <p>New Delhi, India</p>
+            <p>Government medical institution.</p>
+        </div>
+
+        <div class="college-card">
+            <h3>AIIMS Jodhpur</h3>
+            <p>Rajasthan, India</p>
+            <p>Government medical institution.</p>
+        </div>
+
+        <div class="college-card">
+            <h3>Grant Medical College</h3>
+            <p>Mumbai, Maharashtra</p>
+            <p>Government medical college.</p>
+        </div>
+
+        <div class="college-card">
+            <h3>Government Medical College Nagpur</h3>
+            <p>Nagpur, Maharashtra</p>
+            <p>Government medical college.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PRIVATE COLLEGES -->
+
+<section class="college-section">
+
+    <h2>Private & Deemed Medical Colleges</h2>
+
+    <div class="college-grid">
+
+        <div class="college-card">
+            <h3>DY Patil Medical College</h3>
+            <p>Navi Mumbai, Maharashtra</p>
+            <p>Deemed university medical institution.</p>
+        </div>
+
+        <div class="college-card">
+            <h3>Datta Meghe Medical College</h3>
+            <p>Nagpur, Maharashtra</p>
+            <p>Deemed university medical institution.</p>
+        </div>
+
+        <div class="college-card">
+            <h3>Symbiosis Medical College</h3>
+            <p>Pune, Maharashtra</p>
+            <p>Private medical institution.</p>
+        </div>
+
+        <div class="college-card">
+            <h3>Bharati Vidyapeeth Medical College</h3>
+            <p>Pune, Maharashtra</p>
+            <p>Deemed university medical institution.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- COLLEGE COMPARISON -->
+
+<section class="college-section">
+
+    <h2>What Should You Compare Before Selecting a College?</h2>
+
+    <div class="college-list">
+
+        <ul>
+
+            <li>
+                <strong>College Recognition:</strong>
+                Verify the current recognition and approval
+                status through official authorities.
+            </li>
+
+            <li>
+                <strong>Course and Seats:</strong>
+                Check available courses and approved intake.
+            </li>
+
+            <li>
+                <strong>Fee Structure:</strong>
+                Compare tuition fees and other applicable charges.
+            </li>
+
+            <li>
+                <strong>Location:</strong>
+                Consider distance, accommodation and facilities.
+            </li>
+
+            <li>
+                <strong>Admission Eligibility:</strong>
+                Check applicable NEET and counselling requirements.
+            </li>
+
+            <li>
+                <strong>Cut-off and Closing Rank:</strong>
+                Review previous admission trends as guidance,
+                not as a guarantee of future admission.
+            </li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+
+<!-- GUIDANCE -->
+
+<section class="college-section">
+
+    <h2>Our College Selection Support</h2>
+
+    <div class="college-grid">
+
+        <div class="college-card">
+            <h3>College Shortlisting</h3>
+            <p>
+                Identify colleges according to your score,
+                preferences and eligibility.
+            </p>
+        </div>
+
+        <div class="college-card">
+            <h3>Fee Guidance</h3>
+            <p>
+                Understand the fee structure and
+                applicable additional charges.
+            </p>
+        </div>
+
+        <div class="college-card">
+            <h3>College Comparison</h3>
+            <p>
+                Compare available colleges based on
+                relevant admission information.
+            </p>
+        </div>
+
+        <div class="college-card">
+            <h3>Counselling Support</h3>
+            <p>
+                Understand college preferences and
+                counselling procedures.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ENQUIRY FORM -->
+
+<section class="college-section" id="college-enquiry">
+
+    <h2>Get College Selection Guidance</h2>
+
+    <p style="text-align:center; margin-bottom:30px;">
+        Share your details to receive admission guidance.
+    </p>
+
+    <form class="college-form"
+          onsubmit="event.preventDefault(); alert('Thank you! Your enquiry demo has been submitted successfully.');">
+
+        <h3 style="color:#a51d2d;">Student Details</h3>
+
+        <div class="form-row">
+
+            <div>
+                <label>Student Name *</label>
+                <input type="text"
+                       placeholder="Enter student name"
+                       required>
+            </div>
+
+            <div>
+                <label>Student Phone Number *</label>
+                <input type="tel"
+                       pattern="[0-9]{10}"
+                       maxlength="10"
+                       placeholder="10-digit mobile number"
+                       required>
+            </div>
+
+        </div>
+
+
+        <h3 style="color:#a51d2d;">Parent Details</h3>
+
+        <div class="form-row">
+
+            <div>
+                <label>Parent Name *</label>
+                <input type="text"
+                       placeholder="Enter parent name"
+                       required>
+            </div>
+
+            <div>
+                <label>Parent Phone Number *</label>
+                <input type="tel"
+                       pattern="[0-9]{10}"
+                       maxlength="10"
+                       placeholder="10-digit mobile number"
+                       required>
+            </div>
+
+        </div>
+
+
+        <h3 style="color:#a51d2d;">Contact Information</h3>
+
+        <label>Email ID *</label>
+
+        <input type="email"
+               placeholder="Enter email address"
+               required>
+
+
+        <div class="form-row">
+
+            <div>
+                <label>City *</label>
+                <input type="text"
+                       placeholder="Enter city"
+                       required>
+            </div>
+
+            <div>
+                <label>Place *</label>
+                <input type="text"
+                       placeholder="Enter place"
+                       required>
+            </div>
+
+        </div>
+
+
+        <h3 style="color:#a51d2d;">Admission Requirements</h3>
+
+        <label>Looking For *</label>
+
+        <select required>
+
+            <option value="">Select Category</option>
+            <option>Engineering</option>
+            <option>Medical</option>
+            <option>Abroad</option>
+            <option>Others</option>
+
+        </select>
+
+
+        <label>NEET Score (Optional)</label>
+
+        <input type="number"
+               min="0"
+               max="720"
+               placeholder="Enter NEET score">
+
+
+        <label>Preferred College / Location (Optional)</label>
+
+        <input type="text"
+               placeholder="Enter preferred college or location">
+
+
+        <label>Your Message (Optional)</label>
+
+        <textarea rows="5"
+                  placeholder="Write your requirements..."></textarea>
+
+
+        <button type="submit">
+            Submit Enquiry
+        </button>
+
+    </form>
+
+
+    <div class="college-note">
+
+        <strong>Important Note:</strong>
+        College details, recognition, seat availability,
+        fees and admission rules can change. Verify the
+        latest information through official college and
+        counselling authority websites.
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2027 Admission Board. All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>

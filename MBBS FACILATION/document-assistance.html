@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document Assistance | ADMISSION BOARD</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f8f9fc;
+    color: #333;
+}
+
+.navbar {
+    background: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 2px 10px #ddd;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #a51e32;
+}
+
+.logo small {
+    display: block;
+    font-size: 11px;
+    color: #555;
+    margin-top: 4px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 8px;
+    font-size: 14px;
+}
+
+.nav-actions a {
+    display: inline-block;
+    padding: 11px 15px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 13px;
+    margin: 3px;
+}
+
+.student-login {
+    color: #a51e32;
+    border: 1px solid #a51e32;
+}
+
+.admin-login {
+    color: white;
+    background: #333;
+}
+
+.get-guidance {
+    background: #a51e32;
+    color: white;
+}
+
+.hero {
+    background: linear-gradient(120deg, #a51e32, #751426);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    text-align: center;
+    color: #a51e32;
+    margin-bottom: 25px;
+}
+
+.document-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.document-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #ddd;
+    border-top: 4px solid #a51e32;
+}
+
+.document-card h3 {
+    color: #a51e32;
+    margin-bottom: 12px;
+}
+
+.document-card ul {
+    padding-left: 20px;
+    line-height: 1.9;
+}
+
+.note {
+    background: #fff1f2;
+    padding: 20px;
+    margin-top: 30px;
+    border-left: 4px solid #a51e32;
+    line-height: 1.7;
+}
+
+.form-section {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #ddd;
+    max-width: 800px;
+    margin: 50px auto;
+}
+
+.form-section h2 {
+    text-align: center;
+    color: #a51e32;
+    margin-bottom: 25px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+button {
+    background: #a51e32;
+    color: white;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+}
+
+button:hover {
+    background: #851629;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 50px;
+}
+
+@media(max-width: 700px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        line-height: 2.5;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="logo">
+        ADMISSION BOARD
+        <small>Medical | Engineering | Abroad Admissions</small>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About Us</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#admission">MBBS Info</a>
+        <a href="engineering-info.html">Engineering Info</a>
+        <a href="india-abroad.html">Abroad</a>
+    </nav>
+
+    <div class="nav-actions">
+        <a href="student-login.html" class="student-login">Student Login</a>
+        <a href="admin-login.html" class="admin-login">Admin Login</a>
+        <a href="admission-guidance.html" class="get-guidance">Get Guidance</a>
+    </div>
+
+</header>
+
+<section class="hero">
+    <h1>Document Assistance</h1>
+    <p>
+        Get expert guidance for preparing, verifying and organising
+        your admission documents.
+        <br>
+        Make your admission journey simple and hassle-free.
+    </p>
+</section>
+
+<section class="container">
+
+    <h2 class="section-title">Documents Required for Admission</h2>
+
+    <div class="document-grid">
+
+        <div class="document-card">
+            <h3>Academic Documents</h3>
+            <ul>
+                <li>10th Marksheet</li>
+                <li>12th Marksheet</li>
+                <li>School Leaving Certificate</li>
+                <li>Transfer Certificate</li>
+            </ul>
+        </div>
+
+        <div class="document-card">
+            <h3>Entrance Exam Documents</h3>
+            <ul>
+                <li>NEET / JEE Scorecard</li>
+                <li>Admit Card</li>
+                <li>Rank Letter</li>
+                <li>Application Details</li>
+            </ul>
+        </div>
+
+        <div class="document-card">
+            <h3>Identity Documents</h3>
+            <ul>
+                <li>Aadhaar Card</li>
+                <li>Passport Size Photographs</li>
+                <li>Student Signature</li>
+                <li>Parent Identity Proof</li>
+            </ul>
+        </div>
+
+        <div class="document-card">
+            <h3>Additional Documents</h3>
+            <ul>
+                <li>Domicile Certificate</li>
+                <li>Category Certificate (if applicable)</li>
+                <li>Income Certificate (if applicable)</li>
+                <li>Nationality Certificate (if required)</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="note">
+        <strong>Important:</strong>
+        Document requirements may differ according to the course,
+        college, counselling authority and admission category.
+        Always verify the latest official admission instructions.
+    </div>
+
+</section>
+
+<section class="form-section" id="enquiry">
+
+    <h2>Get Document Assistance</h2>
+
+    <form onsubmit="submitEnquiry(event)">
+
+        <div class="form-grid">
+
+            <div class="form-group">
+                <label>Student Name *</label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-group">
+                <label>Student Phone Number *</label>
+                <input type="tel" pattern="[0-9]{10}" maxlength="10" required>
+            </div>
+
+            <div class="form-group">
+                <label>Parent Name *</label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-group">
+                <label>Parent Phone Number *</label>
+                <input type="tel" pattern="[0-9]{10}" maxlength="10" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email ID *</label>
+                <input type="email" required>
+            </div>
+
+            <div class="form-group">
+                <label>City *</label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-group">
+                <label>Place *</label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-group">
+                <label>Looking For *</label>
+                <select required>
+                    <option value="">Select Category</option>
+                    <option>Engineering</option>
+                    <option>Medical</option>
+                    <option>Abroad</option>
+                    <option>Others</option>
+                </select>
+            </div>
+
+            <div class="form-group full-width">
+                <label>Your Message (Optional)</label>
+                <textarea rows="4" placeholder="Tell us about your document assistance requirements"></textarea>
+            </div>
+
+            <div class="full-width">
+                <button type="submit">Submit Enquiry</button>
+            </div>
+
+        </div>
+
+    </form>
+
+</section>
+
+<footer>
+    <p>© 2027 ADMISSION BOARD. All Rights Reserved.</p>
+</footer>
+
+<script>
+function submitEnquiry(event) {
+    event.preventDefault();
+
+    alert("Thank you! Your enquiry has been submitted successfully.");
+
+    event.target.reset();
+}
+</script>
+
+</body>
+</html>
